@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة influxdb_client للغة APL
 
 موصل InfluxDB. كلمات عربية للغة APL تلف حزمة Python الحقيقية `influxdb_client`.
